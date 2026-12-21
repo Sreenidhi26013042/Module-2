@@ -10,7 +10,20 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 Add code here
+num1 = int(input("Enter first integer: "))
+
+num2 = int(input("Enter second integer: "))
+
+f = lambda a, b: a + b
+
+print("Sum:", f(num1, num2))
 
 ## Output
+Enter first integer: 12
+
+Enter second integer: 8
+
+Sum: 20
 
 ## Result
+The program uses a lambda function to add two user-entered integers and prints the sum.
